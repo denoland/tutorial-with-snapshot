@@ -1,0 +1,9 @@
+{
+    "tasks": {
+        "set-up-python": "deno run -A setup_python.ts",
+        "use-python": "deno run --env-file -A use_python.ts"
+    },
+    "imports": {
+        "@deno/sandbox": "jsr:@deno/sandbox@^0.11.0"
+    }
+}
